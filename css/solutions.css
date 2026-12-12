@@ -20,7 +20,7 @@
 
 .goal-input-group input:focus,
 .goal-input-group select:focus {
-    border-color: 0.5px solid blue;
+    border: solid blue;
     box-shadow: 0px 8px 20px rgba(52, 76, 184, 0.5);
 }
 
@@ -49,4 +49,25 @@
 .nav-item:first-child {
     background-color: #17212b;
     color: rgb(64, 124, 202);
+}
+
+/* BONUS */
+.stats-grid:last-child {
+    background-image: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.stats-grid:last-child .stat-number,
+.stats-grid:last-child .stat-label {
+    color: white;
+}
+
+.exercise-item:nth-child(even) .exercise-name::before {
+    content: "⚡";
+    display: block;
+}
+
+/* BONUS DEL BONUS - sullo screen finale c'è l'icona del fuoco nella prima casella, io la metto qui */
+.stats-grid:first-child .stat-number::before {
+    content: "🔥";
+    display: block;
 }
